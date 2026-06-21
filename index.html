@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <h1>🌤 Weather App</h1>
+
+    <div class="search">
+        <input id="city" placeholder="Enter city name">
+        <button onclick="searchWeather()">Search</button>
+    </div>
+
+    <div class="card">
+
+        <h2 id="cityName">City</h2>
+
+        <img id="icon">
+
+        <h1 id="temperature">--°C</h1>
+
+        <p id="weather">Weather condition</p>
+
+        <p>💧 Humidity: <span id="humidity">--</span>%</p>
+
+        <p>🌬 Wind: <span id="wind">--</span> km/h</p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
